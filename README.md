@@ -1,6 +1,6 @@
 # EA SPORTS FC Mobile – Xbox controller mapping for BlueStacks Air (Mac)
 
-A ready-made BlueStacks Air control scheme that lets you play **EA SPORTS FC Mobile** on an Apple Silicon Mac with an **Xbox Wireless Controller**, including sprint, skill moves, lobbed and driven passes, and shot variations.
+A ready-made, gamepad-only BlueStacks Air control scheme that lets you play **EA SPORTS FC Mobile** on an Apple Silicon Mac with an **Xbox Wireless Controller**, including sprint, skill moves, lobbed and driven passes, and shot variations.
 
 FC Mobile has no native controller support, so this scheme maps controller buttons to the game's on-screen touch buttons (taps and swipes) through BlueStacks' Controls editor.
 
@@ -70,7 +70,7 @@ Positions are stored as percentages of the screen, so they should carry over to 
 
 ## Notes
 
-- This scheme is built for the **gamepad**. Some swipes also have keyboard arrow keys assigned, and several of them share the same arrow key, so keyboard play with this file may trigger more than one action. Use the Gamepad tab.
+- This scheme is **gamepad only**. All keyboard bindings have been removed, and only controls with an Xbox button assigned are included.
 - Tested on BlueStacks Air with the FC Mobile 26 button layout.
 - FC Mobile on BlueStacks is not an EA-supported platform. Link your club to an EA Account before switching devices.
 
