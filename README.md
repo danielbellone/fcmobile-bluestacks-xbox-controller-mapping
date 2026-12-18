@@ -48,11 +48,31 @@ Putting a Tap (for sprint) and a separate swipe control (for skills) on the same
 4. Use the **Import** icon next to *Control scheme* and select `FCMobile-Xbox-BlueStacksAir.cfg`.
 5. Switch the editor to the **Gamepad** tab to check the bindings, then **Save**.
 
-## Recommended in-game settings
+## Required FC Mobile settings
 
-- **Settings › Gameplay:** make sure *Gestures Only* is **off** (the scheme needs the on-screen buttons).
-- If stray swipes ever pass the ball to a random spot, turn off tap-to-pass / gesture passing in the same menu.
-- Check **Team Skill Moves** so each direction you use actually has a skill move assigned.
+The mapping taps fixed screen positions, so FC Mobile's buttons must be the same size and in the same place as when this scheme was made. In FC Mobile, open **Settings › Gameplay** and match these exactly:
+
+| Setting | Value | What the game shows when set correctly |
+|---|---|---|
+| Game Controls | **Off** | Virtual Stick on the left and Skill Move Button on the right |
+| Gestures Only | **Off** | Shoot and Pass buttons enabled, in addition to Gestures |
+| Tap/Double-Tap Gesture Passes | **Off** | Pass types will be decided by the AI |
+| Virtual Stick Size | **Off** | Virtual Stick is smaller in size |
+| Floating Virtual Stick | **Off** | Virtual Stick is anchored to a location |
+| Button Size | **On** | Game buttons are larger in size |
+| Large Button Spacing | **Off** | Apply normal button spacing |
+
+Why these matter:
+
+- **Button Size On** and **Large Button Spacing Off** set where the Pass, Through, Shoot and Sprint & Skill buttons sit. If either one is different, the taps and swipes miss their buttons.
+- **Floating Virtual Stick Off** keeps the movement stick in a fixed spot for the left-stick mapping.
+- **Tap/Double-Tap Gesture Passes Off** stops a swipe that ends on the pitch from turning into a pass to that spot.
+
+Also check **Team Skill Moves** so each direction you use has a skill move assigned.
+
+### Missing run circle or free-kick aiming line?
+
+FC Mobile stores settings per device, so a fresh install in BlueStacks starts with default visuals. If the circle under your players or the free-kick aiming line doesn't appear, reset **Settings › Gameplay** to default, then set the values above again. If it still doesn't show, clear FC Mobile's cache from BlueStacks' Android Settings › Apps (not *Clear data*) and restart the game.
 
 ## Tuning
 
