@@ -35,7 +35,7 @@ The recommended mapping is the author's favorite. Both use the same on-screen bu
 | **D-pad up** | Chip shot | Swipe up on Shoot |
 | **D-pad right** | Power shot | Swipe right on Shoot |
 
-In the screenshot, white dots without a label are swipe directions with no controller button. Pass + swipe down (pass and go) and Pass + swipe right are only on the keyboard's **Down** and **Right** arrows; assign a gamepad button in the Controls editor if you want them.
+In the screenshot, white dots without a label are swipe directions with no controller button. Pass + swipe down (pass and go) is only on the keyboard's **Down** arrow, and Pass + swipe right isn't assigned to anything; assign a gamepad button in the Controls editor if you want them.
 
 ## Alternative controller layout
 
@@ -112,7 +112,7 @@ Positions are stored as percentages of the screen, so they should carry over to 
 | Control | Recommended | Alternative |
 |---|---|---|
 | Swipes | Speed 130, Hold = true | Speed 130, Hold = true |
-| Sprint & Skill | Free Look: Sensitivity 1, Speed 15, Delay 50 | MOBA Skill pad: Radius 8, Speed 200, Quick cast |
+| Sprint & Skill | Free Look: Sensitivity 1, Speed 35, Delay 50 | MOBA Skill pad: Radius 8, Speed 200, Quick cast |
 | Movement D-pad | Speed 150 | Speed 150 |
 
 - **Getting a normal pass/shot instead of the variation?** Lower the swipe speed or make the swipe slightly longer.
@@ -121,7 +121,7 @@ Positions are stored as percentages of the screen, so they should carry over to 
 
 ## Notes
 
-- The alternative mapping is **gamepad only**: it has no keyboard bindings. The recommended mapping also keeps a few: the arrow keys (Pass swipes and skill moves) and **V** (Free Look).
+- The alternative mapping is **gamepad only**: it has no keyboard bindings. The recommended mapping also keeps a few: the arrow keys (skill moves, with **Up** and **Down** also triggering Pass swipes) and **V** (Free Look).
 - Tested on BlueStacks Air with the FC Mobile 26 button layout.
 - FC Mobile on BlueStacks is not an EA-supported platform. Link your club to an EA Account before switching devices.
 
