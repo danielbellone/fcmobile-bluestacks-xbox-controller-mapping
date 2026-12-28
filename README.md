@@ -1,14 +1,43 @@
 # EA SPORTS FC Mobile – Xbox controller mapping for BlueStacks Air (Mac)
 
-A ready-made, gamepad-only BlueStacks Air control scheme that lets you play **EA SPORTS FC Mobile** on an Apple Silicon Mac with an **Xbox Wireless Controller**, including sprint, skill moves, lobbed and driven passes, and shot variations.
+Ready-made BlueStacks Air control schemes that let you play **EA SPORTS FC Mobile** on an Apple Silicon Mac with an **Xbox Wireless Controller**, including sprint, skill moves, lobbed and driven passes, and shot variations.
 
-FC Mobile has no native controller support, so this scheme maps controller buttons to the game's on-screen touch buttons (taps and swipes) through BlueStacks' Controls editor.
+FC Mobile has no native controller support, so these schemes map controller buttons to the game's on-screen touch buttons (taps and swipes) through BlueStacks' Controls editor.
 
-**File:** [`FCMobile-Xbox-BlueStacksAir.cfg`](FCMobile-Xbox-BlueStacksAir.cfg)
+## Choose a mapping
+
+| Mapping | File | Sprint and skill moves |
+|---|---|---|
+| ⭐ **Recommended** | [`FCMobile-Xbox-BlueStacksAir-Recommended.cfg`](FCMobile-Xbox-BlueStacksAir-Recommended.cfg) | RT sprints, right stick does skill moves on its own |
+| **Alternative** (original) | [`FCMobile-Xbox-BlueStacksAir.cfg`](FCMobile-Xbox-BlueStacksAir.cfg) | Hold RT, aim with the right stick, release RT to fire the skill |
+
+The recommended mapping is the author's favorite. Both use the same on-screen button positions, so the setup steps and game settings below apply to either one.
 
 ---
 
-## Controller layout
+## Recommended controller layout
+
+![Recommended mapping in the BlueStacks controls editor](images/recommended-layout.webp)
+
+| Xbox button | FC Mobile action | How it's mapped |
+|---|---|---|
+| **Left stick** | Move player | D-pad control on the virtual joystick |
+| **A** | Pass / Switch | Tap on Pass |
+| **Y** | Through pass / 2nd defender | Tap on Through |
+| **X** | Shoot / Slide tackle (Clear) | Tap on Shoot |
+| **RT** | Sprint | Tap on Sprint & Skill |
+| **Right stick** | Skill move in that direction | Free Look control on Sprint & Skill |
+| **LT** | Lob pass / cross | Swipe up on Pass |
+| **D-pad down** | Driven ground pass | Swipe left on Pass |
+| **LB** | Lob through ball | Swipe up on Through |
+| **RB** | Through + swipe down | Swipe down on Through |
+| **B** | Finesse shot | Swipe down on Shoot |
+| **D-pad up** | Chip shot | Swipe up on Shoot |
+| **D-pad right** | Power shot | Swipe right on Shoot |
+
+In the screenshot, white dots without a label are swipe directions with no controller button. Pass + swipe down (pass and go) and Pass + swipe right are only on the keyboard's **Down** and **Right** arrows; assign a gamepad button in the Controls editor if you want them.
+
+## Alternative controller layout
 
 | Xbox button | FC Mobile action | How it's mapped |
 |---|---|---|
@@ -20,17 +49,19 @@ FC Mobile has no native controller support, so this scheme maps controller butto
 | **RT + right stick** | Skill move in that direction | Same MOBA Skill pad – aim with the right stick, **the move fires when you release RT** |
 | **RB** | Lob through ball | Swipe up on Through |
 | **LB** | Through + swipe down | Swipe down on Through |
-| **B** | Driven lob pass | Swipe left on Pass |
-| **LT** | Driven ground pass | Swipe right on Pass |
-| **D-pad up** | Shoot + swipe up | Swipe up on Shoot |
+| **B** | Driven ground pass | Swipe left on Pass |
+| **LT** | Pass + swipe right | Swipe right on Pass |
+| **D-pad up** | Chip shot | Swipe up on Shoot |
 | **D-pad down** | Finesse shot | Swipe down on Shoot |
 | **D-pad right** | Power shot | Swipe right on Shoot |
 
-Gesture meanings follow EA's published FC Mobile button controls. Check your in-game controls screen if EA changes them.
+Gesture names can change between FC Mobile versions, and some online guides are out of date. The game shows the name on the button as you swipe (for example, Pass + swipe left shows **Driven Ground Pass**), so trust that if it differs from these tables.
 
-### Why the sprint / skill setup works this way
+### Sprint and skill: how the two mappings differ
 
-Putting a Tap (for sprint) and a separate swipe control (for skills) on the same Sprint & Skill button creates **two virtual fingers on one button**, which FC Mobile often reads as a pass or a shot. The **MOBA Skill pad** uses a single finger: holding RT presses the button (sprint), and the right stick slides that same finger. FC Mobile only registers the skill swipe when the finger lifts, so **release RT to perform the skill, then press RT again to keep sprinting**.
+The **recommended** mapping uses separate controls for sprint (RT) and skills (right stick), so you don't have to release RT to perform a skill. The trade-off is that both controls touch the same button. If you get accidental passes or shots when using them together, try the alternative mapping.
+
+The **alternative** mapping avoids that. Putting a Tap (for sprint) and a separate swipe control (for skills) on the same Sprint & Skill button creates **two virtual fingers on one button**, which FC Mobile can read as a pass or a shot. The **MOBA Skill pad** uses a single finger: holding RT presses the button (sprint), and the right stick slides that same finger. FC Mobile only registers the skill swipe when the finger lifts, so **release RT to perform the skill, then press RT again to keep sprinting**.
 
 ---
 
@@ -45,12 +76,12 @@ Putting a Tap (for sprint) and a separate swipe control (for skills) on the same
 1. Open FC Mobile in BlueStacks Air and start a Skill Game or Friendly so the on-screen buttons are visible.
 2. If you're in fullscreen, exit it (**Fn + F**) so the side toolbar is visible.
 3. Click the **Game controls** icon on the side toolbar and open the **Controls editor**.
-4. Use the **Import** icon next to *Control scheme* and select `FCMobile-Xbox-BlueStacksAir.cfg`.
+4. Use the **Import** icon next to *Control scheme* and select `FCMobile-Xbox-BlueStacksAir-Recommended.cfg` (or `FCMobile-Xbox-BlueStacksAir.cfg` for the alternative).
 5. Switch the editor to the **Gamepad** tab to check the bindings, then **Save**.
 
 ## Required FC Mobile settings
 
-The mapping taps fixed screen positions, so FC Mobile's buttons must be the same size and in the same place as when this scheme was made. In FC Mobile, open **Settings › Gameplay** and match these exactly:
+The mapping taps fixed screen positions, so FC Mobile's buttons must be the same size and in the same place as when these schemes were made. In FC Mobile, open **Settings › Gameplay** and match these exactly:
 
 | Setting | Value | What the game shows when set correctly |
 |---|---|---|
@@ -78,19 +109,19 @@ FC Mobile stores settings per device, so a fresh install in BlueStacks starts wi
 
 Positions are stored as percentages of the screen, so they should carry over to most displays, but a different aspect ratio may need small adjustments.
 
-| Control | Setting in this file |
-|---|---|
-| Swipes | Speed 130, Hold = true |
-| MOBA Skill pad (Sprint & Skill) | Radius 8, Speed 200, Quick cast |
-| Movement D-pad | Speed 150 |
+| Control | Recommended | Alternative |
+|---|---|---|
+| Swipes | Speed 130, Hold = true | Speed 130, Hold = true |
+| Sprint & Skill | Free Look: Sensitivity 1, Speed 15, Delay 50 | MOBA Skill pad: Radius 8, Speed 200, Quick cast |
+| Movement D-pad | Speed 150 | Speed 150 |
 
 - **Getting a normal pass/shot instead of the variation?** Lower the swipe speed or make the swipe slightly longer.
-- **Swipe sends the ball to a random spot?** The swipe is leaving the button: shorten it (or lower the Skill pad radius).
+- **Swipe sends the ball to a random spot?** The swipe is leaving the button: shorten it (or, in the alternative mapping, lower the Skill pad radius).
 - **Skill moves fire in the wrong direction?** Push the right stick fully in one direction; half-presses and diagonals are less reliable.
 
 ## Notes
 
-- This scheme is **gamepad only**. All keyboard bindings have been removed, and only controls with an Xbox button assigned are included.
+- The alternative mapping is **gamepad only**: it has no keyboard bindings. The recommended mapping also keeps a few: the arrow keys (Pass swipes and skill moves) and **V** (Free Look).
 - Tested on BlueStacks Air with the FC Mobile 26 button layout.
 - FC Mobile on BlueStacks is not an EA-supported platform. Link your club to an EA Account before switching devices.
 
